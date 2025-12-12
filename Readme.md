@@ -8,7 +8,7 @@ The tool consists of two python scripts:
 
 2) `2_ grin-price_visualization0.py` -  which opens a interactive dashboard in your browser which you can open by going to http://127.0.0.1:8050 (just click the link)
 
-
+<img width="2510" height="1257" alt="image" src="https://github.com/user-attachments/assets/998105a5-2557-48cd-aea5-05226efcbaca" />
 
 # Install dependencies
 
